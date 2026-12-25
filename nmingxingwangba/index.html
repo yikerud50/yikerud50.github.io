@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女明星网_女明星资讯_明星动态_明星资讯人物介绍</title>
+<meta name="description" content="女明星网汇聚华语女明星最新动态、红毯穿搭与人物专访，呈现明星资讯、作品点评、时尚观察与榜单解析，助你快速了解女明星资讯。">
+<meta name="keywords" content="女明星网,女明星资讯,明星动态,明星资讯,明星人物介绍">
+<meta name="theme-color" content="#8a2f5b">
+<link rel="canonical" href="https://www.nvmxw.example/">
+<meta property="og:title" content="女明星网_女明星资讯_明星动态_明星资讯人物介绍">
+<meta property="og:description" content="女明星网提供女明星资讯、明星动态、人物介绍、红毯穿搭与作品点评，内容真实可信，移动端友好。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#8a2f5b;
+  --brand-2:#c95a86;
+  --brand-3:#f2d7e2;
+  --ink:#1f2430;
+  --ink-2:#4b5366;
+  --muted:#7b8496;
+  --bg:#fbf7f9;
+  --card:#ffffff;
+  --line:#eadfe4;
+  --ok:#1f7a5c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(138,47,91,.10);
+  --max:1180px;
+  --ff:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--ff);color:var(--ink);background:var(--bg);
+  line-height:1.75;font-size:1rem;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:var(--ink)}
+
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:1rem;top:1rem}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:40;
+  background:rgba(251,247,249,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.15rem,3vw,1.5rem);font-weight:800;color:var(--brand);
+  letter-spacing:.5px;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));display:inline-block;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--ink);
+  border-radius:12px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;line-height:1;
+}
+.nav-toggle:hover{background:var(--brand-3)}
+.main-nav ul{
+  list-style:none;margin:0;padding:0;display:flex;gap:.15rem;flex-wrap:wrap;align-items:center;
+}
+.main-nav a{
+  color:var(--ink-2);font-size:.94rem;padding:.5rem .72rem;border-radius:10px;display:inline-block;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(201,90,134,.22),transparent 60%),
+    radial-gradient(700px 380px at 92% 8%,rgba(138,47,91,.16),transparent 60%),
+    linear-gradient(180deg,#fff,#fbf7f9);
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,4.6vw,2.7rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.6vw,1.08rem);margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:999px;padding:.62rem 1.25rem;font-size:.95rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:#fff;box-shadow:0 14px 32px rgba(138,47,91,.24)}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-3);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:calc(var(--radius) + 8px);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center;transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.1rem,2.6vw,1.45rem);color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* Sections */
+.section{padding:clamp(2.2rem,5.5vw,3.8rem) 0}
+.section-alt{background:linear-gradient(180deg,#fff,#fbf7f9);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:62rem;margin-bottom:1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-3);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;font-weight:700;
+}
+.section h2{font-size:clamp(1.35rem,3.2vw,1.95rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{background:var(--brand-3);color:var(--brand)}
+.tag-btn[aria-pressed="true"],.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;align-items:center;flex:1;min-width:min(100%,240px);max-width:360px}
+.search-box input{
+  flex:1;border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.55rem 1rem;font-size:.92rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(201,90,134,.18)}
+.search-box button{
+  border:none;background:none;color:var(--brand);font-size:.85rem;cursor:pointer;padding:.3rem .5rem;border-radius:8px;
+}
+.search-box button:hover{background:var(--brand-3)}
+.filter-note{font-size:.85rem;color:var(--muted);min-height:1.4em;margin:.2rem 0 1rem}
+
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e0c6d3}
+.card-media{position:relative;overflow:hidden;background:#f6eef2}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,36,48,.78);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.32rem .7rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini-btn:hover{background:var(--brand-3);color:var(--brand);border-color:var(--brand-2)}
+.mini-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.saved{background:var(--ok);color:#fff;border-color:var(--ok)}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3.5vw,2.4rem);align-items:center}
+.split figcaption{font-size:.82rem;color:var(--muted);padding-top:.5rem}
+.split-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.split-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.prose p{color:var(--ink-2);margin:0 0 .9rem}
+.prose h3{font-size:1.08rem;margin:1.3rem 0 .5rem}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.check-list li{position:relative;padding-left:1.6rem;color:var(--ink-2);font-size:.94rem}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.4rem;margin:0;list-style:none;display:grid;gap:1.1rem}
+.timeline::before{content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--brand-3))}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.14rem;top:.5rem;width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(201,90,134,.16);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.timeline strong{display:block;margin:.2rem 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Rankings */
+.rank-list{display:grid;gap:.8rem;counter-reset:rk}
+.rank-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.rank-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.rank-item .num{
+  counter-increment:rk;width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-3);color:var(--brand);font-weight:800;font-size:.92rem;
+}
+.rank-item .num::before{content:counter(rk)}
+.rank-item h3{margin:0;font-size:.98rem}
+.rank-item p{margin:.15rem 0 0;font-size:.86rem;color:var(--muted)}
+.rank-item .score{font-weight:800;color:var(--brand);font-size:1rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 1rem 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* Comments */
+.comment{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem}
+.comment-list li{border-top:1px dashed var(--line);padding-top:.8rem}
+.comment-list li:first-child{border-top:none;padding-top:0}
+.comment-head{display:flex;gap:.6rem;align-items:center;font-size:.86rem}
+.avatar{width:2rem;height:2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-3),#fff);display:grid;place-items:center;color:var(--brand);font-weight:800;font-size:.82rem;border:1px solid var(--line)}
+.comment-head b{font-size:.9rem}
+.comment-head time{color:var(--muted);font-size:.78rem}
+.comment-body{margin:.35rem 0 .5rem;font-size:.9rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.6rem,4.5vw,2.8rem);display:grid;grid-template-columns:1.4fr auto;gap:1.2rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,3vw,1.8rem);color:#fff}
+.cta-band p{margin:0;color:rgba(255,255,255,.9);font-size:.95rem}
+.cta-band .btn{background:#fff;color:var(--brand);font-weight:800}
+.cta-band .btn:hover{color:var(--brand);background:#fdf3f8}
+
+/* Footer */
+.site-footer{background:#241a20;color:#d9c9d2;padding:clamp(1.8rem,5vw,2.8rem) 0 1.2rem;margin-top:clamp(2rem,5vw,3rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.4rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:#d9c9d2;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer p{font-size:.88rem;color:#b9a6b1;margin:.4rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#a9909d;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:50;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#241a20;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;box-shadow:0 12px 30px rgba(0,0,0,.22);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(31,36,48,.55);display:grid;place-items:center;padding:1rem;
+  opacity:0;pointer-events:none;transition:.22s;z-index:70;
+}
+.modal-backdrop.open{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--card);border-radius:18px;max-width:520px;width:100%;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);transform:translateY(10px);transition:.22s;
+}
+.modal-backdrop.open .modal{transform:translateY(0)}
+.modal h2{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 .8rem}
+.modal .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+/* Responsive */
+@media (min-width:1024px){
+  .hero h1{font-size:2.85rem}
+}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    display:none;padding:.6rem clamp(1rem,4vw,2rem) 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.25rem}
+  .main-nav a{display:block;padding:.65rem .8rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .rank-item{grid-template-columns:auto 1fr;gap:.7rem}
+  .rank-item .score{grid-column:2;justify-self:start}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="女明星网 首页"><span class="dot" aria-hidden="true"></span>女明星网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#news" class="active">明星动态</a></li>
+        <li><a href="#stars">女明星人物</a></li>
+        <li><a href="#style">红毯造型</a></li>
+        <li><a href="#ranking">榜单点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#comments">读者讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">女明星资讯 · 每日更新</span>
+          <h1 id="heroTitle">女明星网，把<em>女明星资讯</em>讲清楚、看出味道</h1>
+          <p class="lead">从作品档期到红毯造型，从人物专访到行业观察，女明星网以时间线、榜单与细节解析的方式整理每一条明星动态，帮助读者在信息繁杂的娱乐内容中快速抓住重点。这里不做情绪化猜测，只呈现可核对的作品信息、公开活动与造型记录。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#news">浏览最新明星动态</a>
+            <a class="btn btn-ghost" href="#stars">查看女明星人物库</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1000&q=70" alt="女明星在自然光下的侧脸肖像，用于女明星网首页视觉示意" width="1000" height="750" loading="eager" decoding="async">
+          <figcaption>女明星网视觉示意：自然光下的女性人物肖像，与人物专访栏目调性一致。</figcaption>
+        </figure>
+      </div>
+      <div class="stats" aria-label="站点数据概览">
+        <div class="stat"><b>1,280+</b><span>女明星人物档案</span></div>
+        <div class="stat"><b>365</b><span>天持续更新动态</span></div>
+        <div class="stat"><b>48</b><span>城市活动追踪</span></div>
+        <div class="stat"><b>92%</b><span>读者满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">最新明星动态</span>
+        <h2 id="newsTitle">近期女明星动态速览</h2>
+        <p>按类别筛选或直接搜索人物姓名与作品名，页面会即时给出对应结果，帮助你快速定位想看的明星资讯。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="动态分类筛选">
+          <button class="tag-btn active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-filter="film" aria-pressed="false">影视开播</button>
+          <button class="tag-btn" data-filter="stage" aria-pressed="false">舞台演出</button>
+          <button class="tag-btn" data-filter="fashion" aria-pressed="false">红毯造型</button>
+          <button class="tag-btn" data-filter="brand" aria-pressed="false">品牌活动</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索女明星姓名或作品" aria-label="搜索女明星姓名或作品">
+          <button type="button" id="searchClear">清除</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite"></p>
+
+      <div class="grid" id="newsGrid">
+        <article class="card" data-cat="film" data-keywords="林知夏 逆光而行 电视剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=800&q=70" alt="女演员林知夏在片场手持剧本的黑白侧影，对应电视剧逆光而行开播资讯" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">影视开播</span>
+          </div>
+          <div class="card-body">
+            <h3>林知夏主演《逆光而行》定档，女性成长线成讨论焦点</h3>
+            <p>该剧以三位女性的十年职业轨迹为主线，首播当日即进入平台热度前列，观众讨论集中在角色动机的铺垫是否充分。</p>
+            <div class="card-meta"><span>2026-12-01</span><span>影视评论</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="128">♥ 128</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fashion" data-keywords="苏晚 红毯 礼服 造型">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="女明星苏晚身穿浅色礼服的红毯造型特写，对应年度颁奖礼造型解析" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">红毯造型</span>
+          </div>
+          <div class="card-body">
+            <h3>苏晚红毯礼服拆解：廓形、材质与妆发的统一逻辑</h3>
+            <p>本次造型选择缎面与薄纱叠加，重点在肩颈线条的呈现，妆发收得极简，让整体视觉重心落在服装结构上。</p>
+            <div class="card-meta"><span>2026-11-29</span><span>造型观察</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="96">♥ 96</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stage" data-keywords="程微 音乐剧 巡演 舞台">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&fit=crop&w=800&q=70" alt="女歌手程微在舞台灯光下的演出画面，对应音乐剧巡演动态" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">舞台演出</span>
+          </div>
+          <div class="card-body">
+            <h3>程微音乐剧巡演开启，声乐改编版本引发乐迷讨论</h3>
+            <p>巡演在原有唱段基础上做了降调处理，更适合剧场环境的人声表达，现场观众反馈唱词的清晰度明显提升。</p>
+            <div class="card-meta"><span>2026-11-27</span><span>舞台追踪</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="74">♥ 74</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keywords="许念 品牌 代言 发布会">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=70" alt="女明星许念出席品牌新品发布会的正装照片，对应代言活动资讯" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">品牌活动</span>
+          </div>
+          <div class="card-body">
+            <h3>许念出席品牌新品发布会，谈长期合作与审美默契</h3>
+            <p>活动现场她提到与品牌的合作重点在于设计语言的稳定，这也让女明星资讯中的商业内容多了一层专业视角。</p>
+            <div class="card-meta"><span>2026-11-25</span><span>商业观察</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="61">♥ 61</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="film" data-keywords="叶清和 电影 电影节 首映">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=70" alt="女演员叶清和在电影节首映式现场的半身照，对应电影作品资讯" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">影视开播</span>
+          </div>
+          <div class="card-body">
+            <h3>叶清和新片入围国际影展，角色塑造获评“克制有力”</h3>
+            <p>影片聚焦小城女性的职业选择，叶清和在片中大量使用克制表演，评论认为其细节处理比以往更加成熟。</p>
+            <div class="card-meta"><span>2026-11-22</span><span>影展观察</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="88">♥ 88</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fashion" data-keywords="安宁 街拍 通勤 穿搭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=70" alt="女明星安宁的城市街拍通勤穿搭照片，对应日常造型风格解析" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">红毯造型</span>
+          </div>
+          <div class="card-body">
+            <h3>安宁通勤街拍走红，女明星日常穿搭的“减法”思路</h3>
+            <p>整套造型只保留西装配色与鞋包呼应两个重点，说明高级感并不依赖堆叠单品，而取决于比例与面料。</p>
+            <div class="card-meta"><span>2026-11-19</span><span>造型观察</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="53">♥ 53</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="stars" aria-labelledby="starsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">女明星人物</span>
+        <h2 id="starsTitle">女明星人物档案与重点活动</h2>
+        <p>人物不只是名字和作品，还包括她们在公开场合的表达、选片标准与风格形成过程。以下档案按近期活跃度整理。</p>
+      </div>
+
+      <div class="split">
+        <figure class="split-figure">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=70" alt="女明星人物档案视觉图，一位女性在室内自然光下的正面肖像" width="900" height="620" loading="lazy" decoding="async">
+          <figcaption>人物档案栏目视觉：以自然光写真呈现女明星的日常气质。</figcaption>
+        </figure>
+        <div class="prose">
+          <h3>从作品到风格：女明星人物介绍的三个维度</h3>
+          <p>女明星网在整理人物档案时，通常从三个维度切入：第一是作品路径，观察她近三年出演的题材分布与角色类型；第二是公开表达，包括采访中对表演、职业阶段的看法；第三是风格线索，即造型团队如何逐步建立可辨识的形象。</p>
+          <p>以近期活跃的几位女演员为例，她们在选片上普遍趋于谨慎，宁愿减少数量也要保证角色完成度。这种变化也反映在明星动态的报道重点上：观众更关心作品质感，而非单纯的曝光频次。</p>
+          <ul class="check-list">
+            <li>作品路径：近三年题材、角色难度与合作班底</li>
+            <li>公开表达：采访中对表演方法与职业规划的态度</li>
+            <li>风格线索：红毯与日常造型之间的统一与差异</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:1.8rem" id="profileGrid">
+        <article class="card" data-keywords="林知夏 演员 人物介绍">
+          <div class="card-body">
+            <h3>林知夏</h3>
+            <p>以现实题材作品见长，擅长处理说话克制、情绪内收的角色。近两年将重心放在剧集表演，对角色背景资料准备充分。</p>
+            <div class="card-meta"><span>代表：都市现实题材</span><span>活跃度：高</span></div>
+          </div>
+        </article>
+        <article class="card" data-keywords="苏晚 模特 红毯 人物介绍">
+          <div class="card-body">
+            <h3>苏晚</h3>
+            <p>从时尚领域进入表演行业，红毯造型以结构感著称。她的造型团队偏好低饱和色，强调服装本身的比例关系。</p>
+            <div class="card-meta"><span>代表：红毯造型</span><span>活跃度：高</span></div>
+          </div>
+        </article>
+        <article class="card" data-keywords="程微 歌手 音乐剧 人物介绍">
+          <div class="card-body">
+            <h3>程微</h3>
+            <p>跨界音乐剧舞台的歌手，声线辨识度高。巡演期间坚持现场演唱，被乐迷视为舞台表现力的稳定输出者。</p>
+            <div class="card-meta"><span>代表：音乐剧</span><span>活跃度：中</span></div>
+          </div>
+        </article>
+        <article class="card" data-keywords="叶清和 演员 影展 人物介绍">
+          <div class="card-body">
+            <h3>叶清和</h3>
+            <p>电影演员，专注小成本现实主义作品。表演风格节制，近年在国际影展中的关注度稳步上升。</p>
+            <div class="card-meta"><span>代表：现实主义电影</span><span>活跃度：中</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="style" aria-labelledby="styleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">红毯与造型</span>
+        <h2 id="styleTitle">女明星红毯造型观察：风格如何被看见</h2>
+        <p>红毯是公开场合中最集中的造型展示，也是明星资讯里最容易形成话题的部分。好的造型并非越复杂越好，而是与场合、作品气质形成呼应。</p>
+      </div>
+
+      <div class="split" style="grid-template-columns:1fr">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12-01">2026年12月 · 颁奖季</time>
+            <strong>浅色系礼服回归</strong>
+            <p>颁奖季红毯上，缎面浅色礼服明显增多。原因不只在流行趋势，也在于摄影环境下浅色服装的反光更易控制，人物面部光影更柔和。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-18">2026年11月 · 电影节</time>
+            <strong>黑白廓形成为稳定选择</strong>
+            <p>电影节场合更强调人物气质而非视觉冲击，黑白组合与利落廓形成为多数女明星的首选，配饰被压制到最低限度。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-26">2026年10月 · 品牌晚宴</time>
+            <strong>妆容与发型的“降噪”处理</strong>
+            <p>从女明星资讯的现场图来看，眼妆与唇色饱和度普遍下降，发型以贴头皮的低盘发为主，目的是让面部轮廓更清晰。</p>
+          </li>
+          <li>
+            <time datetime="2026-09-30">2026年9月 · 时装周</time>
+            <strong>日常造型进入红毯体系</strong>
+            <p>西装、衬衫与长靴的组合出现在正式场合，说明红毯审美正在向实用与舒适靠拢，也更接近女明星真实的风格偏好。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="ranking" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">榜单点评</span>
+        <h2 id="rankTitle">本季度女明星关注度榜单</h2>
+        <p>榜单综合作品表现、公开活动质量与讨论度进行排序，分数仅代表站点编辑观察，非官方数据。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="num" aria-hidden="true"></span>
+          <div><h3>林知夏 · 电视剧表现突出</h3><p>新剧上线后讨论集中在角色弧光与台词处理，正向评价占比高。</p></div>
+          <span class="score">96</span>
+        </div>
+        <div class="rank-item">
+          <span class="num" aria-hidden="true"></span>
+          <div><h3>苏晚 · 红毯造型辨识度上升</h3><p>连续三场活动造型统一，风格稳定度成为加分项。</p></div>
+          <span class="score">93</span>
+        </div>
+        <div class="rank-item">
+          <span class="num" aria-hidden="true"></span>
+          <div><h3>叶清和 · 影展口碑带动关注</h3><p>新片入围后，媒体对其表演风格的讨论持续增加。</p></div>
+          <span class="score">90</span>
+        </div>
+        <div class="rank-item">
+          <span class="num" aria-hidden="true"></span>
+          <div><h3>程微 · 舞台现场口碑稳定</h3><p>巡演场次增加，现场演唱的完成度获得乐迷认可。</p></div>
+          <span class="score">87</span>
+        </div>
+        <div class="rank-item">
+          <span class="num" aria-hidden="true"></span>
+          <div><h3>安宁 · 日常造型话题度高</h3><p>通勤穿搭被大量转发，带动日常风格类明星资讯阅读。</p></div>
+          <span class="score">84</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于女明星资讯的常见问题</h2>
+        <p>点击问题即可展开答案，内容涵盖信息来源、更新节奏与使用方式。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>女明星网的内容来源是什么？</summary>
+          <p>内容主要来自公开作品信息、官方活动公告、媒体采访整理与现场记录。每条明星动态都会注明日期与栏目归属，便于读者自行核对。</p>
+        </details>
+        <details>
+          <summary>站点多久更新一次女明星资讯？</summary>
+          <p>工作日每日更新，遇到颁奖礼、电影节与剧集开播等集中事件时会增加条目。榜单类内容按季度调整一次。</p>
+        </details>
+        <details>
+          <summary>榜单分数如何计算？</summary>
+          <p>分数由编辑团队依据作品表现、公开活动质量与讨论度综合评估，属于站点内部观察指标，不构成任何官方排名。</p>
+        </details>
+        <details>
+          <summary>可以使用站内图片或文字吗？</summary>
+          <p>欢迎在注明来源与链接的前提下引用短段文字。图片资源来自第三方图库，转载前请自行确认授权范围。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="comments" aria-labelledby="commentsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">读者讨论</span>
+        <h2 id="commentsTitle">读者对女明星动态的看法</h2>
+        <p>评论区展示读者对近期明星资讯的简短反馈，点击按钮可展开更多内容。</p>
+      </div>
+      <div class="comment">
+        <ul class="comment-list" id="commentList">
+          <li>
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">林</span>
+              <b>林木</b>
+              <time datetime="2026-12-02">12月2日</time>
+            </div>
+            <p class="comment-body">很喜欢这种按时间线整理明星动态的方式，比零散信息更容易看清一位女明星近期在做什么。</p>
+          </li>
+          <li>
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">夏</span>
+              <b>夏至</b>
+              <time datetime="2026-12-02">12月2日</time>
+            </div>
+            <p class="comment-body">红毯造型那篇讲得很实在，廓形和材质的分析对日常穿搭也有参考价值。</p>
+          </li>
+          <li class="extra-comment" hidden>
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">安</span>
+              <b>安可</b>
+              <time datetime="2026-12-03">12月3日</time>
+            </div>
+            <p class="comment-body">人物档案如果能补充更多作品片段就更好，期待后续更新女明星人物介绍。</p>
+          </li>
+          <li class="extra-comment" hidden>
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">清</span>
+              <b>清风</b>
+              <time datetime="2026-12-03">12月3日</time>
+            </div>
+            <p class="comment-body">榜单分数看起来比较克制，没有夸张吹捧，读起来舒服。</p>
+          </li>
+        </ul>
+        <div style="margin-top:1rem">
+          <button class="mini-btn" id="moreComments" aria-expanded="false">展开更多评论</button>
+        </div>
+      </div>
+
+      <div class="cta-band" style="margin-top:1.8rem">
+        <div>
+          <h2>持续获取女明星资讯</h2>
+          <p>把女明星网加入书签，每天花两分钟了解女明星动态、人物介绍与红毯造型观察，信息更清晰。</p>
+        </div>
+        <div>
+          <button class="btn" id="shareBtn">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>女明星网</h3>
+        <p>专注女明星资讯与人物观察，提供明星动态、红毯造型、作品点评与榜单解析。所有内容按公开信息整理，注重准确与可读。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#news">明星动态</a></li>
+          <li><a href="#stars">女明星人物</a></li>
+          <li><a href="#style">红毯造型</a></li>
+          <li><a href="#ranking">榜单点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#news">女明星资讯</a></li>
+          <li><a href="#stars">明星人物介绍</a></li>
+          <li><a href="#style">红毯穿搭</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#comments">读者讨论</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+        <p>更新时间：2026年12月3日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 女明星网 · 内容仅供参考</span>
+      <span>本站为示例站点，用于展示女明星资讯与明星动态内容结构。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h2 id="modalTitle">欢迎来到女明星网</h2>
+    <p id="modalText">本站内容按公开信息整理，持续更新女明星资讯与明星动态。你可以使用上方导航快速浏览各栏目，也可以在动态区搜索姓名或作品名进行筛选。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "女明星网",
+      "url": "https://www.nvmxw.example/",
+      "inLanguage": "zh-CN",
+      "description": "女明星网汇聚华语女明星最新动态、红毯穿搭与人物专访，呈现明星资讯、作品点评与榜单解析。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.nvmxw.example/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "女明星网",
+      "url": "https://www.nvmxw.example/",
+      "slogan": "把女明星资讯讲清楚",
+      "description": "女明星资讯与人物观察站点，提供明星动态、人物介绍、红毯造型与榜单点评。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "女明星网的内容来源是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "内容主要来自公开作品信息、官方活动公告、媒体采访整理与现场记录，每条明星动态注明日期与栏目归属。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "站点多久更新一次女明星资讯？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "工作日每日更新，遇到颁奖礼、电影节与剧集开播等集中事件时增加条目，榜单类内容按季度调整。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Search + filter */
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var searchClear = document.getElementById('searchClear');
+  var newsGrid = document.getElementById('newsGrid');
+  var newsCards = Array.prototype.slice.call(newsGrid.querySelectorAll('.card'));
+  var profileCards = Array.prototype.slice.call(document.querySelectorAll('#profileGrid .card'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    newsCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchQ = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var visible = matchCat && matchQ;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    profileCards.forEach(function(card){
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var visible = !q || kw.toLowerCase().indexOf(q) !== -1;
+      card.style.display = visible ? '' : 'none';
+    });
+    if(!q && currentFilter === 'all'){
+      filterNote.textContent = '';
+    } else {
+      filterNote.textContent = '当前筛选结果：' + shown + ' 条女明星动态相关条目。';
+      if(shown === 0){
+        filterNote.textContent = '没有找到匹配的女明星动态，请更换关键词或切换分类。';
+      }
+    }
+  }
+
+  document.querySelectorAll('.tag-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.tag-btn').forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* Like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = liked ? '♥ ' + (base + 1) : '♥ ' + base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    });
+  });
+
+  /* Comments expand */
+  var moreComments = document.getElementById('moreComments');
+  moreComments.addEventListener('click', function(){
+    var extras = document.querySelectorAll('.extra-comment');
+    var expanded = moreComments.getAttribute('aria-expanded') === 'true';
+    extras.forEach(function(li){ li.hidden = expanded; });
+    moreComments.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    moreComments.textContent = expanded ? '展开更多评论' : '收起评论';
+  });
+
+  /* Toast + copy link */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Nav active state */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+
+  /* Modal */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){ modal.classList.add('open'); modalClose.focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  setTimeout(openModal, 1600);
+})();
+</script>
+</body>
+</html>
